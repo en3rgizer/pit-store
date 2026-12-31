@@ -3,39 +3,39 @@
         "id":  "it.juaca.app",
         "name":  "Juaca",
         "category":  "Giochi",
-        "description":  "Cruciverba, Apegramma, Labirinto e Crucipuzzle. Quattro modi per giocare con le parole.",
-        "version":  "1.0",
-        "code":  1,
-        "notes":  "Prima edizione.",
+        "description":  "Cruciverba, Apegramma, Filo conduttore e altri giochi di parole.",
+        "version":  "1.0.1",
+        "code":  2,
+        "notes":  "Include Filo conduttore.",
         "minSdk":  26,
-        "sha256":  "882f656f5a1e9966321c85c131ddde7d9737ed64c713f7f67fa4f34857dc90c4",
-        "bytes":  6001628,
-        "apk":  "https://github.com/en3rgizer/pit-store/releases/download/juaca-debug-1-882f656f5a1e/juaca-debug.apk"
+        "sha256":  "e7ecc2f896a828eec2b26a4433c5f44a4e351edc54e1c5f407bb3703e5e1dc41",
+        "bytes":  5997625,
+        "apk":  "https://github.com/en3rgizer/pit-store/releases/download/juaca-debug-2-e7ecc2f896a8/juaca-debug.apk"
     },
     {
         "id":  "io.github.en3rgizer.kinevo",
         "name":  "Kinevo",
         "category":  "Fitness",
         "description":  "Esplora gli esercizi in 3D, ruota la visuale e organizza la tua scheda di allenamento settimanale.",
-        "version":  "0.1.0",
-        "code":  1,
+        "version":  "0.1.1",
+        "code":  2,
         "notes":  "Catalogo di esercizi e schede personali. Per dispositivi ARM64.",
         "minSdk":  24,
-        "sha256":  "07bf262fadd9783231ea081cfdb83af6465cb1d443d87ea49565e7f7b9c69ba3",
+        "sha256":  "b0b6cd150daecff6f0723a2c9e4ed8dfef7d689d84647cfe9cd762d622568110",
         "bytes":  72913800,
-        "apk":  "https://github.com/en3rgizer/pit-store/releases/download/kinevo-debug-1-07bf262fadd9/kinevo-debug.apk"
+        "apk":  "https://github.com/en3rgizer/pit-store/releases/download/kinevo-debug-2-b0b6cd150dae/kinevo-debug.apk"
     },
     {
         "id":  "it.pitstore.app.debug",
         "name":  "Pit Store",
         "category":  "Utilità",
         "description":  "Scopri le app, installale e tienile aggiornate da un unico posto.",
-        "version":  "1.0.0",
-        "code":  1,
-        "notes":  "Prima edizione.",
+        "version":  "1.0.1",
+        "code":  2,
+        "notes":  "Catalogo aggiornato con le nuove versioni delle app.",
         "minSdk":  26,
-        "sha256":  "838b4ff808201afc5defd01bb25f3a4e11660794b4ad0d7e6579337549f9295c",
-        "bytes":  11990121,
-        "apk":  "https://github.com/en3rgizer/pit-store/releases/download/pit-store-debug-1-838b4ff80820/pit-store-debug.apk"
+        "sha256":  "f1cbdb9b9d438c226536925e2cbc28f463cba54259473da3e45758e7f7540e68",
+        "bytes":  11583887,
+        "apk":  "https://github.com/en3rgizer/pit-store/releases/download/pit-store-debug-2-f1cbdb9b9d43/pit-store-debug.apk"
     }
 ]
