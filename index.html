@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pit Store · Android</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101514;color:#f6faf7;font:17px/1.5 system-ui}main{max-width:780px;padding:8vh 6vw;margin:auto}header{font-weight:800;font-size:24px}b,a{background:#c5fa69;color:#15201f;border-radius:16px;padding:8px 14px}b{font-style:italic;margin-right:8px}h1{font-size:clamp(48px,8vw,82px);letter-spacing:-.06em;line-height:1.04;margin:64px 0 24px}p,small{color:#becbc5}a{display:inline-block;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:32px;margin:12px 0}article{padding:18px 0;border-top:1px solid #3a4541}h2{margin:0}section{margin-top:42px}
+</style>
+<main><header><b>P.</b> Pit Store</header>
+<h1>Le tue app,<br>in un solo posto.</h1>
+<p>Scopri Juaca e Kinevo. Scarica Pit Store per installarle e ricevere gli aggiornamenti su Android.</p>
+<a id="download" href="https://github.com/en3rgizer/pit-store/releases">Vai alle versioni di prova</a>
+<p><small>Android 8 o successivo · APK di debug per test. Se richiesto, autorizza il browser a installare Pit Store. Per installare le altre app, concedi il permesso a Pit Store.</small></p>
+<section></section></main>
+<script>
+fetch('apps.json').then(r=>r.json()).then(apps=>{
+ for(const app of apps){
+  if(app.id==='it.pitstore.app.debug'){
+   const link=document.querySelector('#download')
+   if(app.apk.startsWith('https://github.com/en3rgizer/pit-store/releases/download/')){
+    link.href=app.apk
+    link.textContent='Scarica Pit Store · '+(app.bytes/1048576).toFixed(1)+' MB'
+   }
+   continue
+  }
+  const card=document.createElement('article')
+  for(const [tag,value] of [['h2',app.name],['small',app.category+' · v'+app.version],['p',app.description]]){
+   const el=document.createElement(tag);el.textContent=value;card.append(el)
+  }
+  document.querySelector('section').append(card)
+ }
+}).catch(()=>{})
+</script></html>
