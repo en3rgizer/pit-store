@@ -30,12 +30,12 @@
         "name":  "Pit Store",
         "category":  "Utilità",
         "description":  "Scopri le app, installale e tienile aggiornate da un unico posto.",
-        "version":  "1.0.1",
-        "code":  2,
+        "version":  "1.0.2",
+        "code":  3,
         "notes":  "Catalogo aggiornato con le nuove versioni delle app.",
         "minSdk":  26,
-        "sha256":  "f1cbdb9b9d438c226536925e2cbc28f463cba54259473da3e45758e7f7540e68",
-        "bytes":  11583887,
-        "apk":  "https://github.com/en3rgizer/pit-store/releases/download/pit-store-debug-2-f1cbdb9b9d43/pit-store-debug.apk"
+        "sha256":  "09490b02172604b72e5d74fee59609fbff1bb39c8c5b932c3fb3761245cf8127",
+        "bytes":  11583899,
+        "apk":  "https://github.com/en3rgizer/pit-store/releases/download/pit-store-debug-3-09490b021726/pit-store-debug.apk"
     }
 ]
