@@ -4,13 +4,13 @@
         "name":  "Juaca",
         "category":  "Giochi",
         "description":  "Cruciverba, Apegramma, Filo conduttore e altri giochi di parole.",
-        "version":  "1.0.11",
-        "code":  12,
+        "version":  "1.0.12",
+        "code":  13,
         "notes":  "Include Filo conduttore.",
         "minSdk":  26,
-        "sha256":  "ba148cf76c5a0f31f8625ac4b5e9c2c31bdf305ba816cb34184dd8d6baaac753",
-        "bytes":  9561752,
-        "apk":  "https://github.com/en3rgizer/pit-store/releases/download/juaca-debug-12-ba148cf76c5a/juaca-debug.apk"
+        "sha256":  "5d5153b225a5cb6a83cadb12e1d1b37dbe2d20cb1ec2d69ef1f679b9c880d5d6",
+        "bytes":  9620169,
+        "apk":  "https://github.com/en3rgizer/pit-store/releases/download/juaca-debug-13-5d5153b225a5/juaca-debug.apk"
     },
     {
         "id":  "io.github.en3rgizer.kinevo",
